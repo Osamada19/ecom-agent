@@ -258,7 +258,6 @@ async def receive(request: Request, background_tasks: BackgroundTasks):
         msg_type = msg.get("type")
 
         # 1. Images
-        # Let the customer know we cannot process images and ask for a text description.
         if msg_type == "image":
             _send(phone, "ما كنقدرش نشوف الصور — صيفط لينا سؤالك كتابةً وغادي نعاونك دابا 🙏\n"
                          "I can't view images — could you describe what you're looking for and I'll help you right away!\n"
@@ -266,14 +265,13 @@ async def receive(request: Request, background_tasks: BackgroundTasks):
             return {"status": "ok"}
 
         # 2. Audio Voice Notes
-        # Let the customer know voice notes are unsupported and ask them to type their question.
+        
         if msg_type in ("audio", "voice"):
             _send(phone, "ما كنقدرش نسمع الرسائل الصوتية دابا — عفاك كتب ليا سؤالك وغادي نجاوبك فالحين 🙏\n"
                          "Je ne peux pas écouter les messages vocaux pour le moment — écrivez votre message et je vous réponds tout de suite 🙏")
             return {"status": "ok"}
 
         # 3. Location Pins
-        # Convert GPS coordinates into a Google Maps URL and hand off to the agent for delivery location handling.
         if msg_type == "location":
             loc = msg.get("location", {})
             lat = loc.get("latitude")
