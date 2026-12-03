@@ -1,207 +1,143 @@
-=== ABOUT THE STORE ===
+# Trottinette Shams — Demo Knowledge Base
 
-ElectroMA is a store specializing in electric scooters and electric bikes.
-We serve commuters, students, and delivery riders looking for electric mobility.
+## Store identity
+- Store name: Trottinette Shams / SHAMS Electric Scooters
+- City: Nador, Morocco
+- Location shown in posts: Hay Al Matar, Rue 30, Nador. Some posts also write Nador Jadid, Rue 30.
+- Phone / WhatsApp shown in posts: 0691970455 / +212 691 970455
+- Instagram: @trottinetteshams
+- Opening hours: 10:00 AM–8:00 PM, seen by Oussama on Google Maps on 2026-12-03. Days were not specified in the note he shared, so confirm holiday/Friday changes with the shop before real use.
+- Main activity: electric scooters and electric bikes.
+- Services shown publicly: sales, repair, rental, after-sales service, delivery across Morocco.
+- Public positioning: electric scooters, e-bikes, tires, helmets/accessories, local service in Nador.
 
-Store Name: ElectroMA
-Website: contact the store team for the website address.
-Physical address and showroom: contact the store team for details.
-Support hours: Monday–Saturday, 09:30–19:00 UTC; closed Sundays.
+## What the assistant should help with
+- Answer questions about models shown in this knowledge base.
+- Help customers compare models by budget, speed, autonomy, power, and use case.
+- Ask for the customer's city when delivery is mentioned.
+- Ask for the model name when the customer asks about availability, price, repair, or spare parts.
+- Collect useful lead details: name, city, phone/WhatsApp, model wanted, budget, and whether the need is buying, renting, repairing, or spare parts.
+- If stock, repair cost, exact delivery time, warranty details, or a model is not confirmed in this KB, say the shop will confirm and collect the customer's details.
 
-=== ELECTRIC SCOOTERS ===
+## Products and public details
 
-Scooter Urban X7
-- Description: Entry-level daily commuter scooter. Lightweight, foldable in 3 seconds.
-- Motor: 350W
+### Teknes PRO PLUS
+- Type: electric scooter
+- Public price shown: 3,500 DH
 - Max speed: 25 km/h
-- Range: 25 km per charge
-- Charging time: 5–6 hours
-- Max load: 100 kg
-- Weight: 12.5 kg
-- Price: 320 USD
-- Warranty: 6 months (motor + battery)
-- Colors: Black, White
-
-Scooter Rider Pro 500
-- Description: Mid-range scooter with better range and suspension — good for daily commutes on uneven roads.
-- Motor: 500W
-- Max speed: 32 km/h
-- Range: 40 km per charge
-- Charging time: 6–7 hours
+- Autonomy: up to 30 km
 - Max load: 120 kg
-- Weight: 15 kg
-- Price: 480 USD
-- Warranty: 12 months (motor + battery)
-- Colors: Black, Grey, Red
+- Notes from post: premium quality, best price claim, after-sales service, free delivery across Morocco.
+- Good fit: short city trips and simple daily movement.
 
-Scooter MaxSpeed 8 Off-Road
-- Description: All-terrain scooter with dual shock absorbers and wider off-road tires. Popular with delivery riders.
-- Motor: 800W (dual motor optional +60 USD)
+### Teverun Fighter Space
+- Type: electric scooter
+- Public price shown: 7,500 DH public price; 6,500 DH reseller price
+- Motor: dual motor, 800W x 2
+- Max speed: 65 km/h
+- Battery: 52V 18Ah
+- Range: 45–65 km
+- Brakes: hydraulic brakes
+- Tires: 10 inches
+- Notes from post: guarantees, local service, delivery throughout Morocco.
+- Good fit: customers who want more power and range.
+
+### WOLF MONO MOTEUR / off-road style scooter
+- Type: electric scooter
+- Power: 1600W maximum
+- Max speed: 55 km/h
+- Battery: 48V 15.6Ah
+- Autonomy: 25–45 km
+- Extra: NFC feature, free bag included in the post
+- Good fit: customers who want a stronger scooter with off-road style.
+
+### BISON GT
+- Type: electric scooter
+- Brand shown: EcoXtrem Urban Mobility
 - Max speed: 45 km/h
-- Range: 50 km per charge
-- Charging time: 8 hours
-- Max load: 130 kg
-- Weight: 19 kg
-- Price: 750 USD
-- Warranty: 12 months (motor + battery)
-- Colors: Black, Camo Green
+- Max autonomy: 40 km
+- Motor power: 1000W
+- Battery: 48V 13Ah lithium
+- Tires: 10 inches
+- Suspension: front and rear
+- Good fit: urban mobility with more comfort and power than entry models.
 
-Scooter Kids Mini E100
-- Description: Entry electric scooter for kids aged 8–14. Speed-limited for safety.
-- Motor: 150W
-- Max speed: 15 km/h (adjustable, can be capped at 10 km/h)
-- Range: 12 km per charge
-- Max load: 50 kg
-- Price: 160 USD
-- Warranty: 6 months
-- Colors: Blue, Pink, Black
+### XTREME
+- Type: electric scooter
+- Public price shown: 5,199 DH
+- Notes from post: free delivery in Morocco; availability/color should be confirmed by the shop.
+- Visible details: digital display, front storage bag, wide off-road tires, rear disc brake, rear light.
 
-=== ELECTRIC BIKES ===
+### Ecoxtrem Armored
+- Type: electric scooter
+- Notes from posts: rugged/off-road style, knobby tires, suspension, front light, battery bag shown in one post.
+- Public posts mention a new price, but the exact current price is not confirmed in this KB.
+- Good fit: customers asking for a tough-looking scooter.
 
-E-Bike City Comfort
-- Description: Step-through frame electric bike for everyday city riding. Comfortable upright riding position.
-- Motor: 250W rear hub
-- Battery: 36V 10Ah (removable)
-- Range: 45 km per charge (pedal-assist)
-- Max speed: 25 km/h
-- Charging time: 4–5 hours
-- Price: 890 USD
-- Warranty: 12 months (motor + battery), 24 months (frame)
-- Colors: Matte Black, Sand Beige
+### Cooper Touring / Touring Pro
+- Type: electric scooter / seated electric model shown in posts
+- Visible details: LED headlights, disc brakes, rear suspension, seats still wrapped in protective plastic in the post.
+- Exact price and current availability are not confirmed in this KB.
 
-E-Bike Trail Sport
-- Description: Mountain-style electric bike with front suspension fork. Good for mixed city/off-road use.
-- Motor: 350W mid-drive
-- Battery: 36V 13Ah (removable)
-- Range: 55 km per charge (pedal-assist)
-- Max speed: 30 km/h
-- Charging time: 5–6 hours
-- Price: 1,150 USD
-- Warranty: 12 months (motor + battery), 24 months (frame)
-- Colors: Black/Orange, Grey/Blue
+### Green Mobility folding electric bike
+- Type: folding electric bike
+- Visible details: fat tires, front suspension fork, disc brakes, downtube battery, rear cargo rack.
+- Exact price and current availability are not confirmed in this KB.
 
-E-Bike Cargo Delivery Pro
-- Description: Reinforced frame and rear rack built for food/parcel delivery riders. Extra-durable tires.
-- Motor: 500W rear hub
-- Battery: 48V 15Ah (removable, dual-battery option available +180 USD)
-- Range: 70 km per charge
-- Max speed: 32 km/h
-- Max load (rider + cargo): 180 kg
-- Price: 1,390 USD
-- Warranty: 12 months (motor + battery), 24 months (frame)
-- Colors: Black, White
+### Tires, helmets, accessories
+- The shop publicly shows many scooter/bike tires and helmets/accessories.
+- For tires, ask the customer for tire size, scooter/bike model, and a photo if possible.
+- Do not confirm a tire or spare part is available unless the shop confirms it.
 
-=== ACCESSORIES ===
+## Common customer questions and safe answers
 
-Unisex Protective Helmet — 25 USD (S/M/L, Black/White/Grey)
-Universal Replacement Charger — 35 USD (compatible with all ElectroMA scooter models — confirm model when ordering)
-Reinforced U-Lock — 22 USD
-Scooter Storage Bag — 15 USD
-Waterproof Rain Cover — 13 USD
-Replacement Battery (model-specific) — price varies by model, ask us via WhatsApp with your model name
+### “What is the price?”
+Answer with the model price only if it is listed above. If the model is not listed, ask which model they mean and say the shop will confirm the current price.
 
-=== BATTERY, RANGE & CHARGING FAQ ===
+### “Is it available?”
+Do not promise stock. Say availability changes and the shop can confirm quickly. Ask for the model and city.
 
-Q: How long does the battery last (lifespan, not per-charge)?
-A: All batteries are rated for 500–800 full charge cycles (roughly 2–3 years of normal daily use) before noticeable capacity loss.
+### “Do you deliver?”
+Public posts mention delivery across Morocco, and some posts say free delivery. For a final order, ask for the city and say the shop will confirm delivery details.
 
-Q: Can I ride in the rain?
-A: Our scooters and e-bikes are splash-resistant (IP54) but not fully waterproof. Avoid deep puddles and heavy rain. We sell a rain cover for extra protection.
+### “Do you repair scooters?”
+Yes, repair and after-sales service are shown publicly. Ask for the model, the problem, and whether the scooter still turns on. Do not diagnose the repair or quote a repair price without shop confirmation.
 
-Q: Range advertised vs. real range?
-A: Advertised range is measured under ideal conditions (flat road, 70kg rider, eco mode). Expect 15-25% less in real city conditions depending on rider weight, terrain, and speed mode.
+### “Do you rent?”
+Rental is shown publicly. Ask for the rental date, duration, and model type wanted. Do not confirm rental price or availability unless the shop confirms it.
 
-Q: Can the battery be swapped/upgraded?
-A: E-bikes have removable batteries — upgrades and spares available. Scooter batteries are internal on most models except the MaxSpeed 8, which supports a spare battery pack.
+### “Which model is good for me?”
+Ask three things: budget, daily distance, and city or off-road use. Then suggest from the listed models:
+- Low budget / short city trips: Teknes PRO PLUS
+- More range and power: Teverun Fighter Space
+- Strong off-road style: WOLF MONO MOTEUR or Ecoxtrem Armored
+- Comfortable urban use: BISON GT
 
-Q: What if the battery stops holding charge?
-A: Covered under warranty if within the warranty period and not due to physical damage or water exposure. Contact us with your order number.
+### “Where are you located?”
+Trottinette Shams is in Nador, Hay Al Matar, Rue 30. Some posts also write Nador Jadid, Rue 30.
 
-=== SHIPPING POLICY ===
+### “How can I contact you?”
+Customers can contact the shop on WhatsApp at 0691970455.
 
-We deliver worldwide to every country and city, including remote areas. There is no city or country restriction. When a customer asks whether we deliver to their city, answer yes in their language: "Yes, we deliver to [city]." Delivery availability is confirmed; only shipping costs and delivery estimates may need confirmation.
+## Lead collection flow
+When a customer shows buying, rental, repair, or spare-part intent, collect:
+1. Name
+2. City
+3. Phone or WhatsApp
+4. Need: buy, rent, repair, tire, or spare part
+5. Model or budget
+6. Any urgent detail, for repair: model + problem
 
-Contiguous United States: estimated 2-5 business days after dispatch.
-Canada and United Kingdom: estimated 2-5 business days after dispatch, excluding customs delays.
-All other destinations and remote areas: delivery is available; estimated 2-5 business days after dispatch.
+Then summarize the request clearly for the shop.
 
-Shipping fees per order:
-- Contiguous United States: free for orders containing a scooter or e-bike. Accessories-on  ly orders below 30 USD: 3 USD; 30 USD or more: free.
-- Canada and United Kingdom: 100 USD for orders containing an e-bike; otherwise 60 USD for orders containing a scooter; accessories-only orders: 15 USD.
-- All other destinations: delivery is available; the store team will confirm the shipping fee for the full address. Do not apply US, Canadian, or UK rates to other destinations.
-- Mixed orders use the highest applicable fee once; do not add multiple shipping fees.
+## Do not invent
+- Do not invent current stock.
+- Do not invent repair prices.
+- Do not invent warranty length unless the shop confirms it.
+- Do not invent opening-hour exceptions; use 10:00 AM–8:00 PM unless the shop confirms a change.
+- Do not promise same-day delivery.
+- Do not say a model is available in a specific color unless confirmed.
+- Prices in this KB come from public posts and may change; the shop confirms the final price before payment.
 
-Prices and shipping fees exclude any applicable taxes, import duties, and customs charges. The store team must confirm these charges and the final payable total. Do not invent a tax rate or promise duty-free delivery.
-Collect the delivery address (street and city) , code postal is not needed , only a simple address works .
-A tracking link is provided after dispatch.
-Scooters and e-bikes ship in reinforced boxes — inspect the box on delivery before signing.
-
-=== CASH ON DELIVERY (COD) ===
-
-Cash on delivery is not offered.
-Orders use full payment by an accepted payment method; there is no deposit threshold.
-The assistant collects order details and sends them to the owner. It cannot charge a card, collect card details, verify a payment, or generate a payment link. The store team handles payment instructions and confirmation.
-If delivery fails, contact the store team to arrange redelivery. Any additional shipping fee must be confirmed before payment.
-
-=== RETURNS & WARRANTY ===
-
-Returns accepted within 7 days of delivery if unused, in original packaging, with no signs of riding (battery must show zero or near-zero usage cycles).
-Once a scooter/e-bike has been ridden, it is no longer eligible for a full return — only warranty repair applies.
-
-Warranty covers manufacturing defects in motor, battery, and frame (see individual product warranty periods).
-Warranty does NOT cover: water damage, crash/impact damage, unauthorized repairs, normal battery capacity degradation over time.
-
-To claim warranty: contact the store team with your order number and a description of the issue. The team can request photos or videos directly; the assistant cannot inspect them.
-Minor repairs (tires, brakes, cables) can often be handled by any local bike/scooter repair shop — ask us first, we may cover the cost if it's a warranty issue.
-
-=== PAYMENT METHODS ===
-
-Accepted payment methods:
-- Visa / Mastercard
-- PayPal
-- Bank transfer
-
-The store team handles payment processing; the assistant cannot process payments.
-Cash on delivery, installment payments, and cryptocurrency are not offered.
-All catalog prices are in US dollars (USD). The USD currency applies to every supported destination; no currency conversion is provided.
-Applicable shipping, taxes, and import charges are separate; refer to the shipping policy and have the store team confirm any unknown charges before payment.
-
-=== PROMOTIONS ===
-
-Current promotions:
-- ELECTRO10 → 10% off scooter item prices (first-time customers only).
-- BUNDLE5 → 5 USD off merchandise when you buy any scooter/bike + 2 accessories together.
-- DELIVERY0 → Free standard shipping on merchandise subtotals above 800 USD worldwide. Does not waive taxes or import charges.
-
-Discount codes must be applied at checkout. One code per order. Cannot be combined with other discounts. The assistant cannot apply a code or create a checkout.
-
-=== FREQUENTLY ASKED QUESTIONS ===
-
-Q: Do I need a license to ride an electric scooter/bike?
-A: Check the relevant local transport authority for license, registration, helmet, age, and permitted-use requirements for your location and model.
-
-Q: Does it come assembled?
-A: Scooters arrive mostly assembled — just unfold and charge. E-bikes require basic assembly (handlebars, pedals, front wheel) — instructions included, takes about 15-20 minutes. We can recommend a local shop if you'd prefer professional assembly.
-
-Q: Which model is best for daily commuting under 10km?
-A: Urban X7 (scooter) or E-Bike City Comfort — both are efficient for short daily trips and easier on the budget.
-
-Q: Which model is best for delivery work?
-A: MaxSpeed 8 Off-Road (scooter) or Cargo Delivery Pro (e-bike) — built for higher daily mileage and heavier loads.
-
-Q: Can I test ride before buying?
-A: Contact the store team to confirm test ride availability and showroom locations.
-
-Q: Do you offer installment payments?
-A: Installment payments are not offered.
-
-=== CONTACT & SUPPORT ===
-
-Contact the store team through the connected WhatsApp conversation.
-WhatsApp: use the connected store conversation.
-Email: contact the store team for the support email address.
-Website: contact the store team for the website address.
-
-Support hours: Monday–Saturday, 09:30–19:00 UTC. Closed Sundays.
-Human response times vary; do not promise a specific response deadline.
-For urgent issues (defective unit, damaged in transit), contact the store team with your order details.
+## Demo note
+This KB is built from public Trottinette Shams posts for a demo, with opening hours added from Oussama's Google Maps check. Before real use, the shop should confirm current prices, stock, warranty, delivery rules, rental prices, repair process, and any opening-hour exceptions.
