@@ -17,7 +17,7 @@ _COOLDOWN = 900  # seconds
 
 TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID")
-STORE_NAME = os.getenv("STORE_NAME", "ElectroMA")
+STORE_NAME = os.getenv("STORE_NAME", "SHAMS")
 
 # True only if both required Telegram vars are present
 _TELEGRAM_CONFIGURED = bool(TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)
