@@ -1,6 +1,6 @@
 # OSADAagent — E-commerce AI Agent
 
-OSADAagent is an AI agent for e-commerce customer support and ordering. This repository contains its WhatsApp deployment for ElectroMA, a demo electric scooter and e-bike store.
+OSADAagent is an AI agent for e-commerce customer support and ordering. This repository contains its WhatsApp deployment: a demo built on public information from a real electric scooter store in Nador.
 
 Project page and demo video: https://osamada19.github.io/OSADAagents-landing-page/
 
