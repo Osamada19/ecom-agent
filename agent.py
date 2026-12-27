@@ -198,30 +198,8 @@ If the customer declines or requests changes:
 # LLM Provider Configuration
 
 
-# #  1: OpenRouter 
-# llm = ChatOpenAI(
-#     model=os.getenv("LLM_MODEL", "google/gemini-3.8-flash"),
-#     temperature=0,
-    
-#     openai_api_key=os.getenv("OPENROUTER_API_KEY"),
-#     openai_api_base="https://openrouter.ai/api/v1"
-# )  
 
-# #  2: Google Direct 
-# llm = ChatGoogleGenerativeAI(
-#     model="gemini-2.5-flash",
-#     temperature=0,
-#     google_api_key=os.getenv("GOOGLE_API_KEY")
-# )
-
-# #  3: Groq 
-# llm = ChatGroq(
-#     model="llama-3.3-70b-versatile",
-#     temperature=0,
-##     api_key=os.getenv("GROQ_API_KEY")
-# )
-
-#  4: DeepSeek 
+# DeepSeek 
 llm = ChatDeepSeek(
     model="deepseek-flash",
     temperature=0,
@@ -229,12 +207,7 @@ llm = ChatDeepSeek(
     timeout=60
 )
 
-# #  5: OpenAI Direct 
-# llm = ChatOpenAI(
-#     model="gpt-4o-mini",
-#     temperature=0,
-#     api_key=os.getenv("OPENAI_API_KEY")
-# )
+
 
 
 MEMORY_DB_PATH = os.getenv("MEMORY_DB_PATH", "memory.db")

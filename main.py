@@ -158,9 +158,9 @@ def process_customer_message(phone: str, text: str):
             )
         else:
             reply = (
-                "معلاش، كاين مشكل تقني دابا. صبر شوية وجرب عاود، ولا تواصل معانا: +212-6XX-XXXXXX\n"
-                "Désolé, problème technique. Réessayez plus tard ou contactez-nous: +212-6XX-XXXXXX\n"
-                "Sorry, I'm having trouble. Please try again or contact support at +212-6XX-XXXXXX."
+                "معلاش، كاين مشكل تقني دابا. صبر شوية وجرب عاود. \n"
+                "Désolé, problème technique. Réessayez plus tard .\n"
+                "Sorry, I'm having trouble. Please try again ."
             )
 
         print(config)
